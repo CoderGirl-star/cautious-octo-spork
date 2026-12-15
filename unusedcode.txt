@@ -1,0 +1,65 @@
+
+
+ stroke(color(188, 83, 245, 50))//my fave colour
+
+ colour(227, 226, 184,50)//end stone
+
+//disc
+ strokeWeight(10)
+    stroke(color(255, 0, 230))
+    //noFill()
+    for (let widthdiff = 75; widthdiff <= 2000; widthdiff += 70) {
+        circle(width / 2, height / 2, width - widthdiff)
+    }
+
+
+//portalesque
+function circl3() {
+    strokeWeight(10)
+    noFill()
+    for (x = 0; x < 8; x++) {
+        circle(random(10, 200), random(10, 200), random(100, width))
+        stroke(purplegradients[Math.floor(Math.random() * purplegradients.length)])
+    }
+
+}
+
+//bubbles
+strokeWeight(10)
+    noFill()
+    for (x = 0; x < 50; x++) {
+        circle(random(100, width - 150), random(0, height), random(5, 100))
+        stroke(bluegradients[Math.floor(Math.random() * bluegradients.length)])
+    }
+
+
+function stringthings() {
+    background("black")
+    xcoord = 0
+    ycoord = 0
+    strokeWeight(10)
+    stroke(color(255, 0, 230))
+    for (let sp = 0; sp <= height; sp += 45) {
+        line(0, sp, sp, height)
+    }
+    //twice for the glow outline
+    strokeWeight(5)
+    stroke(color(255, 255, 255))//white causes glow
+    for (let sp = 0; sp <= height; sp += 45) {
+        line(0, sp, sp, height)
+    }
+
+    strokeWeight(10)
+    stroke(color(255, 0, 230))
+    for (let sp = 1; sp <= width; sp += 35.5) {
+        line(sp, 0, width, sp)
+    }
+    //twice for the glow outline
+    strokeWeight(5)
+    stroke(color(255, 255, 255))
+    for (let sp = 1; sp <= width; sp += 35.5) {
+        line(sp, 0, width, sp)
+    }
+
+
+}
