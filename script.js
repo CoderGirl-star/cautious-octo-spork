@@ -7,7 +7,7 @@ function setup() {
 }
 function draw() {
     frameRate(15)
-    sn0w()
+    tree()
 }
 
 
@@ -36,5 +36,18 @@ function sn0w() {
 
 function tree(){
     fill("DarkGreen")
-    triangle(height/2, width/2, width/2 - 50, height/2 - 50, width/2 - 200, height/2 + 500)
+    let x = width / 2;
+    let y = height / 2;
+   // Top triangle
+  triangle(x, y - 140, x - 50, y - 40, x + 50, y - 40);
+
+  // Middle triangle
+  triangle(x, y - 90, x - 75, y + 35, x + 75, y + 35);
+
+  // Bottom triangle
+  triangle(x, y - 30, x - 100, y + 140, x + 100, y + 140);
+}
+
+function windowResized() {
+  resizeCanvas(windowWidth, windowHeight);
 }
